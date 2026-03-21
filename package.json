@@ -1,0 +1,25 @@
+{
+  "name": "flashstream",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "dependencies": {
+    "@aptos-labs/ts-sdk": "^5.2.1",
+    "@shelby-protocol/media-prepare": "^0.0.1",
+    "@shelby-protocol/sdk": "^0.2.4",
+    "esbuild": "^0.27.4",
+    "get-tsconfig": "^4.13.6",
+    "resolve-pkg-maps": "^1.0.0",
+    "zod": "^4.3.6"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "tsx": "^4.21.0"
+  }
+}
